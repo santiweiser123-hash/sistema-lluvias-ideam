@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="login-container">
+      <h2>Ingreso al Sistema del IDEAM</h2>
+      <form onsubmit="login(event)">
+        <input type="text" id="usuario" placeholder="Usuario" required />
+        <input type="password" id="clave" placeholder="Contraseña" required />
+        <button type="submit">INGRESAR</button>
+      </form>
+      <p id="mensaje" class="error"></p>
+    </div>
+    <script src="codigo.js"></script>
+    <script type="text/javascript">
+      (function (d, t) {
+        var v = d.createElement(t),
+          s = d.getElementsByTagName(t)[0];
+        v.onload = function () {
+          window.voiceflow.chat.load({
+            verify: { projectID: "6a07b006a62d285256e036f8" },
+            url: "https://general-runtime.voiceflow.com",
+            voice: {
+              url: "https://runtime-api.voiceflow.com",
+            },
+          });
+        };
+        v.src = "https://cdn.voiceflow.com/widget-next/bundle.mjs";
+        v.type = "text/javascript";
+        s.parentNode.insertBefore(v, s);
+      })(document, "script");
+    </script>
+  </body>
+</html>
